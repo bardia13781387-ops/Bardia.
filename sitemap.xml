@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+ <url>
+  <loc>https://yourdomain.com/</loc>
+  <image:image><image:loc>https://yourdomain.com/b1.jpg</image:loc></image:image>
+  <image:image><image:loc>https://yourdomain.com/b2.jpg</image:loc></image:image>
+  <image:image><image:loc>https://yourdomain.com/b3.jpg</image:loc></image:image>
+  <image:image><image:loc>https://yourdomain.com/b4.jpg</image:loc></image:image>
+  <image:image><image:loc>https://yourdomain.com/b5.jpg</image:loc></image:image>
+  <image:image><image:loc>https://yourdomain.com/b6.jpg</image:loc></image:image>
+  <image:image><image:loc>https://yourdomain.com/b7.jpg</image:loc></image:image>
+  <image:image><image:loc>https://yourdomain.com/b8.jpg</image:loc></image:image>
+  <image:image><image:loc>https://yourdomain.com/b9.jpg</image:loc></image:image>
+  <image:image><image:loc>https://yourdomain.com/b10.jpg</image:loc></image:image>
+ </url>
+</urlset>
